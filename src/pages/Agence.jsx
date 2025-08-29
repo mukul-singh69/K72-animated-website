@@ -31,13 +31,17 @@ const Agence = () => {
     gsap.to(imgDivRef.current, {
       scrollTrigger: {
         trigger: imgDivRef.current,
-        markers: true,
         start: "top 24%",
         end: "top -170%",
         pin: true,
+        pinSpacing:true,
+        pinReparent:true,
+        pinType:"transform",
+        scrub:1,
+        anticipatePin:1,
+        invalidateOnRefresh:true,
         onUpdate: (data) => {
           const ImgIndex = Math.floor(data.progress * imgArray.length);
-          console.log(ImgIndex)
           imgRef.current.src=imgArray[ImgIndex]
           
         },
@@ -46,10 +50,10 @@ const Agence = () => {
   });
   return (
     <div>
-      <div className="section1">
+      <div className="section1 text-white py-1">
         <div
           ref={imgDivRef}
-          className=" absolute h-[20vw] w-[15vw] overflow-hidden top-[24%] left-[30%]  rounded-3xl "
+          className=" absolute h-[20vw] w-[15vw] overflow-hidden top-48 left-[30%]  rounded-3xl "
         >
           <img
             ref={imgRef}
