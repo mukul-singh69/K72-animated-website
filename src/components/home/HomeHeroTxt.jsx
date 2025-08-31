@@ -3,7 +3,7 @@ import VideoComponent from "./VideoComponent";
 
 const HomeHeroTxt = () => {
   return (
-    <div className="font-[font1] uppercase pt-5">
+    <div className="font-[font1] uppercase pt-5 ">
       <div className="text-[9.5vw] text-center leading-[8vw] ">
         The spark for
       </div>

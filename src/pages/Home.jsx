@@ -7,10 +7,10 @@ import VideoComponent from '../components/home/VideoComponent'
 const Home = () => {
   return (
     <div className='text-white'>
-      <div className='h-screen w-screen fixed'>
+      <div className='h-screen w-screen fixed '>
         <VideoComponent/>
       </div>
-      <div className='w-screen h-screen relative flex flex-col justify-between '>
+      <div className='w-screen h-screen relative flex flex-col justify-between overflow-x-hidden '>
         <HomeHeroTxt/>
         <HomeBottomTxt/>
       </div>
